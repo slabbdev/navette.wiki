@@ -1,0 +1,26 @@
+**navette — the browser for agents**
+
+- [[Home]]
+- **Use it**
+  - [[Getting Started]]
+  - [[CLI Reference]]
+  - [[HTTP API Reference]]
+  - [[MCP Integration]]
+  - [[Docker]]
+- **Sessions, secrets, humans**
+  - [[Sessions and State]]
+  - [[Secrets and Logins]]
+  - [[Security]]
+- **Ecosystem**
+  - [[n8n Integration]]
+  - [[Chat Plugin]]
+  - [[Site Recipes]]
+- **Evidence**
+  - [[Benchmarks]]
+  - [[Demos]]
+- **Project**
+  - [[Architecture]]
+  - [[Development]]
+  - [[Releases]]
+  - [[Roadmap and Known Gaps]]
+  - [[FAQ and Philosophy]]
